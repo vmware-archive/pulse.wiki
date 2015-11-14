@@ -6,7 +6,7 @@ The API server for Pulse is built on top of [Spring Boot](https://projects.sprin
 
 ## React / Flux
 
-The client for Pulse is built with [React](https://facebook.github.io/react/) components using the [Flux architecture](https://facebook.github.io/flux/) as implemented by [Redux](http://redux.js.org/).
+The client for Pulse is built with [React](https://facebook.github.io/react/) components using the [Flux architecture](https://facebook.github.io/flux/) as implemented by [Redux](http://redux.js.org/). See [[Thinking in Redux]] for more information.
 
 * [axios](https://github.com/mzabriskie/axios) for network communication
 * [webpack](https://webpack.github.io/) for bundling script and style assets
